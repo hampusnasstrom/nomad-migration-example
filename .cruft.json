@@ -1,0 +1,27 @@
+{
+  "template": "https://github.com/FAIRmat-NFDI/cookiecutter-nomad-plugin",
+  "commit": "d306850507a46af96b5ab71129582655ce534c86",
+  "checkout": null,
+  "context": {
+    "cookiecutter": {
+      "full_name": "Hampus Näsström",
+      "email": "hampus.naesstroem@physik.hu-berlin.de",
+      "github_username": "hampusnasstrom",
+      "plugin_name": "nomad-migration-example",
+      "module_name": "nomad_migration_example",
+      "short_description": "An example plugin showing how a parser can be used to migrate from one version of an ELN schema to the next",
+      "version": "0.1.0",
+      "license": "Apache Software License 2.0",
+      "include_schema_package": true,
+      "include_normalizer": false,
+      "include_parser": true,
+      "include_app": false,
+      "include_example_uploads": true,
+      "_copy_without_render": [
+        "*.html"
+      ],
+      "_template": "https://github.com/FAIRmat-NFDI/cookiecutter-nomad-plugin"
+    }
+  },
+  "directory": null
+}
